@@ -5,7 +5,7 @@
 ## 安装
 
 1. 先按 [CLI 安装说明](https://github.com/Saury-t/apikit_cli#readme) 安装命令行工具，并运行 `apikit -h` 确认可以使用。
-2. [下载本仓库 ZIP](https://github.com/Saury-t/apikit_cli_skill/archive/refs/heads/main.zip) 并解压，将目录命名为 `apikit-cli-skill`，放入所用 AI 助手的 skills 目录。以 Codex 为例，放在 `%USERPROFILE%\.codex\skills\apikit-cli-skill`。
+2. [下载本仓库 ZIP](https://github.com/Saury-t/apikit_cli_skill/archive/refs/heads/main.zip) 并解压，将目录命名为 `apikit-cli-skill`，放入所用 AI 助手的 skills 目录。以 Codex 为例，Windows 放在 `%USERPROFILE%\.codex\skills\apikit-cli-skill`，macOS 放在 `~/.codex/skills/apikit-cli-skill`。
 3. 确认该目录下直接包含 `SKILL.md` 和 `references/`。
 
 ## 包含的说明
